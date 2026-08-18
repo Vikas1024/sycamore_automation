@@ -61,6 +61,27 @@ npm install
 
 Dependencies will be installed automatically. Playwright browsers are included.
 
+### Selenium Downloads Flow
+
+This project includes a manual Selenium downloads interaction that opens the page, asks the user for the exact text to match, normalizes it, asks for confirmation, and then clicks the dynamic XPath-based link.
+
+Example locator pattern:
+
+```ts
+//div/p[contains(text(),'${normalizedText}')]/following-sibling::p[1]/a
+```
+
+Run the flow in a normal terminal:
+
+```bash
+npx playwright test tests/ui/selenium-downloads.spec.ts --project=chromium --headed
+```
+
+Then:
+1. type the exact text shown on the Selenium downloads page
+2. confirm with `yes` or `no`
+3. the script will only click the matched download link after confirmation
+
 ## 🧪 Running Tests
 
 ### Run All Tests
