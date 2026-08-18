@@ -1,0 +1,5 @@
+# Environment files
+config/.env.*
+.env
+.env.*
+!.env.example
