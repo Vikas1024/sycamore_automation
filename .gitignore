@@ -1,5 +1,23 @@
-# Environment files
-config/.env.*
+# Dependencies
+node_modules/
+
+# Playwright output
+playwright-report/
+blob-report/
+test-results/
+playwright/.cache/
+
+# Build output
+coverage/
+dist/
+build/
+
+# Environment and secrets
 .env
 .env.*
 !.env.example
+config/.env.*
+
+# Logs and local files
+*.log
+.DS_Store
