@@ -1,7 +1,7 @@
 {
   "name": "sycamore_automation",
   "version": "1.0.0",
-  "description": "",
+  "description": "Playwright and TypeScript UI/API automation framework with reusable fixtures and environment-aware configuration.",
   "main": "index.js",
   "directories": {
     "test": "tests"
@@ -16,8 +16,15 @@
     "test:dev": "ENV=dev playwright test",
     "report": "playwright show-report"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "playwright",
+    "typescript",
+    "ui-automation",
+    "api-testing",
+    "test-automation",
+    "qa"
+  ],
+  "author": "Vikas Bhat",
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.62.1",
