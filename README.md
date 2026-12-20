@@ -68,7 +68,6 @@ pages/               Page Object Model classes
 tests/api/           API test specifications
 tests/ui/            Browser test specifications
 tests/manual/        Opt-in interactive browser exercises
-testdata/            Test data
 utils/               Environment configuration and helpers
 playwright.config.ts Playwright runner, browser and reporting configuration
 ```
